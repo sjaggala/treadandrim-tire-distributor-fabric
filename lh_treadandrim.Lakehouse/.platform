@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Lakehouse",
+    "displayName": "lh_treadandrim"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "ca9fd263-2429-b37a-447c-709f3ffce766"
+  }
+}
